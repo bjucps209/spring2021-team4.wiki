@@ -12,6 +12,8 @@ For scoring the main way of earning points would be based on the amount of time 
 ## Hardware/Software:
 For this project we will be designing on a windows 10 OS and using Java and JavaFX Game Picture:
 
+## Sketch:
+
 
 ## Features:
 Basic Functionality:
