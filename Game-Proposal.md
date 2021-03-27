@@ -19,7 +19,7 @@ For this project we will be designing on a windows 10 OS and using Java and Java
 ![](https://github.com/bjucps209/spring2021-team4/blob/main/wiki_images/gameSketch.jpg)
 
 ## Features:
-### Basic Functionality:
+Basic Functionality:
 * Title screen – new game (reset total score), load game (load game with name to get total score back), about (credits), options (game controls, difficulty), info (total score, player currently loaded, high scores) 
 * About screen 
 * Scoring - more time yields more score.  
