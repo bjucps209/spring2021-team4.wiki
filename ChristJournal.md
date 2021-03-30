@@ -1,6 +1,7 @@
 # Conner's Journal
 
 ## Time Worked
+
 * 3/25 - 1 hour
 * 3/26 - 1 hour
 * 3/27 - 15 min
