@@ -9,5 +9,5 @@
 ## Journals
 * [Christ Journal](https://github.com/bjucps209/spring2021-team4/wiki/ChristJournal)
 * [Raddatz Journal](https://github.com/bjucps209/spring2021-team4/wiki/RaddatzJournal)
-* [Shouyu Journal]()
+* [Shouyu Journal](https://github.com/bjucps209/spring2021-team4/wiki/ShouyuJournal)
 * [Rich Journal]
