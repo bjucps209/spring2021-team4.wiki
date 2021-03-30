@@ -7,7 +7,7 @@
 * [Design Proposal]
 
 ## Journals
-* [Christ Journal]
-* [Raddatz Journal]
+* [Christ Journal](https://github.com/bjucps209/spring2021-team4/wiki/ChristJournal)
+* [Raddatz Journal]()
 * [Shouyu Journal]
 * [Rich Journal]
