@@ -8,6 +8,6 @@
 
 ## Journals
 * [Christ Journal]
-[Radditz Journal]
-[]
+[Raddatz Journal]
+[Shouyu Journal]
 []
