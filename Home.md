@@ -5,3 +5,9 @@
 
 ## Design
 * [Design Proposal]
+
+## Journals
+* [Christ Journal]
+[Radditz Journal]
+[]
+[]
