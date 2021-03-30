@@ -5,6 +5,7 @@
 
 ## Design
 * [Design Proposal]
+* [Serialization-Design](https://github.com/bjucps209/spring2021-team4/wiki/Serialization-Design)
 
 ## Journals
 * [Christ Journal](https://github.com/bjucps209/spring2021-team4/wiki/ChristJournal)
