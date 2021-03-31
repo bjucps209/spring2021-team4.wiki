@@ -15,3 +15,16 @@ The line after player's information consist the number of game Object
 The format for game object comes with object type, UpLeftXPosition, UpLeftYposition, direction, speed, and additiona affects on the object, each separate by a colon. Additionally, information for additional affects will be separate by commas within the colons.
 
 The file ends with ENDL#, indicate the end of a files
+
+## Example of saving file data
+
+
+## url for save/load function and test case
+[Save/Load Methods]
+https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameController.cs
+
+[Unit Tests]
+https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameControllerTest.cs
+
+Unit Test Load File:
+https://github.com/cps209-team3/joust/blob/master/17-42-49.txt
