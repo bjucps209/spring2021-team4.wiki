@@ -19,6 +19,10 @@ The file ends with ENDL#, indicate the end of a files
 ## Example of saving file data
 
 
+#problem
+1. what if save at the end of game
+2. what if powerup are place in user, such as freeze
+
 ## url for save/load function and test case
 [Save/Load Methods]
 https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameController.cs
