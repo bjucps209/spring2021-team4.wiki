@@ -2,7 +2,8 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-#example# | Base Map | Required | JD Efting | Done |
+| serialization | Required | Shouyu | ?  |
+|---------|------|-------------|--------|
 
 
 # Beta 4/17/2021
@@ -20,3 +21,6 @@
 
 # Final Release 4/28/2021
 
+
+| Feature | Type | Assignee(s) | Status |
+|---------|------|-------------|--------|
