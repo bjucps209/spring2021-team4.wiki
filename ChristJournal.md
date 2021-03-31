@@ -10,3 +10,7 @@
 * 3/29 - 15 min
 * 3/30 - 30 min
 * 3/31 - 100 min
+
+| DATE | TASKS | TIME SPENT |
+|------|--------|--------|
+| DATE | TASKS | TIME SPENT |
