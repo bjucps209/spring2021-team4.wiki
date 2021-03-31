@@ -5,7 +5,7 @@
 
 ## Design
 * [Game Specification](https://github.com/bjucps209/spring2021-team4/wiki/2.-Game-Specification)
-* [Design Document]()
+* [Design Document](https://github.com/bjucps209/spring2021-team4/wiki/Design-Document)
 
 ## Journals
 * [Christ Journal](https://github.com/bjucps209/spring2021-team4/wiki/ChristJournal)
