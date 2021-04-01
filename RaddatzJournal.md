@@ -1,3 +1,10 @@
 # Ryan Raddatz
 
+| Date | Tasks Accomplished | Time Spent |
+|-|-|-|
+| 3/25/21 | Team Meeting to write proposal | 2hr |
+| 3/26/21 | Team Meeting to revise proposal | 1hr |
+| 3/27/21 | Finalized game proposal | 30 minutes |
+| 3/31/21 | Writing Level Design Wiki and initial design for level editor| 1hr|
+
 
