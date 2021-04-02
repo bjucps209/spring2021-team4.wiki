@@ -13,5 +13,5 @@ Here is an example of a file that has been written to:
 01LEVEL042NEWOBSTACLEX=023Y=050NEWOBSTACLEX=000Y=000031NEWENTITYTYPE=TRACKERX=100Y=100031NEWPOWERUPTYPE=FREEZEX=150Y=15001LEVELEND
 
 # Links to Classes
-[Level Data](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Level.java)
+[Level Data](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Level.java) <br>
 [Model Classes](https://github.com/bjucps209/spring2021-team4/tree/main/Wave/src/model)
