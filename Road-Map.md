@@ -12,7 +12,7 @@
 |Save/Load | Required | Joel | in progress |
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
-|Profile | Required | Joel | in progress |
+|Profile | Required | Conner/Joel | in progress |
 
 
 
