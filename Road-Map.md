@@ -10,7 +10,7 @@
 |Cheat mode | Required | Conner | in progress |
 |Help screen | Required | Nick | in progress |
 |Save/Load | Required | Joel | in progress |
-|Level | Required | Ryan | in progress |
+|Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
 |Profile | Required | Joel | in progress |
 
