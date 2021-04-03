@@ -4,7 +4,7 @@ The game will be save in a customize .dat file named with username, using JAVA b
 The first line of file will consist of the amount of time left at the current level:
 ## Note:
 If the amount of time left is equal to 0. In another phrase the user saved at the end of a level.
-The file will simply save the game at the **next level **
+The file will simply save the game at the **next level ** with the exception that it is already the end of game
 
 ##
 The second line of file will consist of a number indicate the current level
