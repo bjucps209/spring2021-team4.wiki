@@ -54,3 +54,9 @@ https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Wave.java
 https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/WaveTest.java
 
 
+Peer Review:
+2021/4/3 4:17 pm
+Reviewer: Conner
+Recommendation: Beware of change might occur later during the implementation stage, such as adding new variables.
+
+
