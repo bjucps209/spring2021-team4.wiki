@@ -14,4 +14,5 @@ Here is an example of a file that has been written to:
 
 # Links to Classes
 [Level Data](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Level.java) <br>
-[Model Classes](https://github.com/bjucps209/spring2021-team4/tree/main/Wave/src/model)
+[Model Classes](https://github.com/bjucps209/spring2021-team4/tree/main/Wave/src/model)<br>
+[Load/Save Methods](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Wave.java)
