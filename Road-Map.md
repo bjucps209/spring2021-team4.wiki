@@ -4,15 +4,15 @@
 |---------|------|-------------|--------|
 |Title Screen | Required | Nick | in progress |
 |About Screen | Required | Nick | in progress |
-|Scoring | Required | ? | in progress |
-|Difficulty level | Required | ? | in progress |
+|Scoring | Required | Nick | in progress |
+|Difficulty level | Required | Conner/Nick | in progress |
 |Sound effects | Required | Nick | in progress |
-|Cheat mode | Required | ? | in progress |
+|Cheat mode | Required | Conner | in progress |
 |Help screen | Required | Nick | in progress |
 |Save/Load | Required | Joel | in progress |
-|Level | Required | ? | in progress |
+|Level | Required | Ryan | in progress |
 |Level Designer | Required | Ryan | in progress |
-|Profile | Required | ? | in progress |
+|Profile | Required | Joel | in progress |
 
 
 
