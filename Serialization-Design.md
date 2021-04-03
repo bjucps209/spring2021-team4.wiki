@@ -29,10 +29,10 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 1
      * Jack;SHIP1;100;20;300;450;10;10;Faster,5,20  
-   //Explanation: Faster is an example affect make player move faster. The    player gain a increase of speed by5, and for 20 seconds
+### Explanation: Faster is an example affect make player move faster. The    player gain a increase of speed by5, and for 20 seconds
      * 3
      * EnemyObject;GHOST;100;230;4;4;Freeze,0,5
-// Explanation: Freeze is an powerup that change the deltax and deltay for EnemyObject to 0 for 5 seconds
+### Explanation: Freeze is an powerup that change the deltax and deltay for EnemyObject to 0 for 5 seconds
      * Obstacle;Obstacle;100;250;0;0
      * PowerUp;Freeze;20;50;0;0
      * ENDL#
