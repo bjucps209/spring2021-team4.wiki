@@ -48,10 +48,9 @@ The file ends with ENDL#, indicate the end of a files
 
 ## url for save/load function and test case
 [Save/Load Methods]
-https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameController.cs
+https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Wave.java
 
 [Unit Tests]
-https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameControllerTest.cs
+https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/WaveTest.java
 
-Unit Test Load File:
-https://github.com/cps209-team3/joust/blob/master/17-42-49.txt
+
