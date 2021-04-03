@@ -4,6 +4,7 @@
 |---------|------|-------------|--------|
 | serialization | Required | Shouyu | ?  |
 |---------|------|-------------|--------|
+|Auxiliary Screens | Required | Nick | in progress |
 
 
 # Beta 4/17/2021
