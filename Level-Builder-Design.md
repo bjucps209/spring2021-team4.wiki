@@ -6,11 +6,11 @@ The user will be able drag and drop obstacles, entities, and powerups to be easi
 # File Format Section
 The information from the level designer will be written to a text document. To potentially enable multiple levels to be saved at once, the information for each level will begin with a ##LEVEL, where ## refers which level will precede based on how many levels have been written. After that will be the information about the level, delimited with appropriate headers such as: OBSTACLES- First a 3 digit number about the length of the obstacle string, then all obstacles and information about them here, each delimited by a given word such as NEWOBSTACLE. ENTITIES - First a 3 digit number about the length of the entity string, then all entities and information about entities here, each delimited by a given word such as NEWENTITY. POWERUPS - First a 3 digit number about the length of the powerup string, then all powerups information about powerups here, each delimited by a given word such as NEWPOWERUP. When there is no more information about the level, the level editor would write ##LEVELEND. 
 
-In the case that I decide to switch to dat files, the information will be stringified the same, the individual levels will be delimited differently. For example, the after the ##LEVEL, a 4 digit number will precede describing the length of the information of the level.
-
 Here is an example of a file that has been written to:
 
 01LEVEL042NEWOBSTACLEX=023Y=050NEWOBSTACLEX=000Y=000031NEWENTITYTYPE=TRACKERX=100Y=100031NEWPOWERUPTYPE=FREEZEX=150Y=15001LEVELEND
+
+In the case that I decide to switch to dat files, the information will be stringified the same, the individual levels will be delimited differently. For example, the after the ##LEVEL, a 4 digit number will precede describing the length of the information of the level.
 
 # Links to Classes
 [Level Data](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Level.java) <br>
