@@ -8,3 +8,8 @@ The level information will be saved to a binary file. To potentially allow for m
 [Level Data](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Level.java)<br>
 [Model Classes](https://github.com/bjucps209/spring2021-team4/tree/main/Wave/src/model)<br>
 [Save Method](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/LevelEditorMainWindow.java)
+
+# Design Review
+Joel
+4/3/21 at 4:20
+Recommended adding a sample file - implemented
