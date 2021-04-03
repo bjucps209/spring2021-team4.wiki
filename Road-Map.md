@@ -3,7 +3,6 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | serialization | Required | Shouyu | ?  |
-|---------|------|-------------|--------|
 |Auxiliary Screens | Required | Nick | in progress |
 
 
