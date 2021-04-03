@@ -1,3 +1,3 @@
 # File Format
-The file format for this part of the project will be in a form like this:
-"Highscore:name-score"
+The file format I will use will be a binary file format. I will put a name and a score with "-" delimiter between the two and each line will represent a different user.
+# File Example
