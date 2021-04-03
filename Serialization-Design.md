@@ -23,6 +23,7 @@ The format for game object comes with object type; specific Object Type; UpperLe
 The file ends with ENDL#, indicate the end of a files
 
 ## Example of saving file data
+###note: the following will give a basic concept of the file as in txt format. Note in .dat format.
 ### Example 1
      * 15
      * 2
