@@ -4,7 +4,7 @@
 |---------|------|-------------|--------|
 |Title Screen | Required | Nick | in progress |
 |About Screen | Required | Nick | in progress |
-|Scoring | Required | Nick | in progress |
+|Scoring | Required | Conner/Nick | in progress |
 |Difficulty level | Required | Conner/Nick | in progress |
 |Sound effects | Required | Nick | in progress |
 |Cheat mode | Required | Conner | in progress |
