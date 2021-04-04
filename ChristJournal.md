@@ -14,4 +14,4 @@
 | 4/1 | Game Specification (fixing some issues). Worked on majority of java classes. | 3 hours |
 | 4/2 | Code work | 0.5 hours |
 | 4/3 | Team meeting, peer review, design specification, game model charts and wiki, coding | 2.25 hours |
-| **WEEL OF 3/28-4/3** | **TOTAL FOR THE WEEK** | **8.25** |
+| **WEEL OF 3/28-4/3** | **TOTAL FOR THE WEEK** | **8.25 hours** |
