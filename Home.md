@@ -6,6 +6,8 @@
 * [Design Document](https://github.com/bjucps209/spring2021-team4/wiki/Design-Document)
 * [Road map](https://github.com/bjucps209/spring2021-team4/wiki/Road-Map)
 
+## Design Documents
+
 ## Journals
 * [Christ Journal](https://github.com/bjucps209/spring2021-team4/wiki/ChristJournal)
 * [Raddatz Journal](https://github.com/bjucps209/spring2021-team4/wiki/RaddatzJournal)
