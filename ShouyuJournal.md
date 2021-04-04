@@ -6,3 +6,5 @@
 | 3/26/21 | Revised game proposal | 1hr |
 | 3/27/21 | Finalized game proposal | 30 minutes |
 | 3/30/21 | Initial serizalization design | 30 minutes |
+| 4/2/21 | Finalize serizalization design | 120 minutes |
+| 4/3/21 | Peer review | 30 minutes |
