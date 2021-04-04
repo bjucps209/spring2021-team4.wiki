@@ -1,4 +1,4 @@
-![](https://github.com/bjucps209/spring2021-team4/blob/main/wiki_images/team4UMLFinal.png)
+![](https://github.com/bjucps209/spring2021-team4/blob/main/wiki_images/UML.png)
 
 ## Wave
 
