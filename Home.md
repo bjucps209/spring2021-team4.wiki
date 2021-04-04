@@ -3,7 +3,6 @@
 ## Game
 * [Game Proposal](https://github.com/bjucps209/spring2021-team4/wiki/1.-Game-Proposal)
 * [Game Specification](https://github.com/bjucps209/spring2021-team4/wiki/2.-Game-Specification)
-* [Design Document](https://github.com/bjucps209/spring2021-team4/wiki/Design-Document)
 * [Road map](https://github.com/bjucps209/spring2021-team4/wiki/Road-Map)
 
 ## Design Documents
