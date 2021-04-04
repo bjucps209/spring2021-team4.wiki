@@ -41,6 +41,7 @@ Methods
 * initialize(): initializes necessary info for the menu
 * loadUser(): loads a new user
 * getInstance(): gets Singleton instance
+* loadCustomLevels(): loads a list of custom levels from the level editor
 
 ## Game
 
