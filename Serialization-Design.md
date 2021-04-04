@@ -13,12 +13,16 @@ The third line of file will consist the difficulty level of the game in String, 
 
 The fourth line consist a number indicate number of player
 
-The format for player's information comes with username; shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
+A string of ###user will come before every string line consist of user information
+
+The format for player's information comes in a **string line** with username; shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
 
 The line after player's information consist the number of game Object
+
 ## Note: this will only appear if the player did not save at the end of game.
 
-The format for game object comes with object type; specific Object Type; UpperLeftXPosition; UpperLeftYposition; deltaX; delatY; and additional affects on the object, each separate by a colon. Additionally, information for additional affects will be separate by commas within the colons.
+A string of ###gameobject will come before every string line consist of game object
+The format for game object comes in a **string line** with object type; specific Object Type; UpperLeftXPosition; UpperLeftYposition; deltaX; delatY; and additional affects on the object, each separate by a colon. Additionally, information for additional affects will be separate by commas within the colons.
 
 The file ends with ENDL#, indicate the end of a files
 
@@ -29,20 +33,26 @@ The file ends with ENDL#, indicate the end of a files
      * 2
      * easy
      * 1
+     * ###user
      * Jack;SHIP1;100;20;300;450;10;10;Faster,5,20  
 ### Explanation: Faster is an example affect make player move faster. The    player gain a increase of speed by5, and for 20 seconds
      * 3
+     * ###gameobject
      * EnemyObject;GHOST;100;230;4;4;Freeze,0,5
 ### Explanation: Freeze is an powerup that change the deltax and deltay for EnemyObject to 0 for 5 seconds
+     * ###gameobject
      * Obstacle;Obstacle;100;250;0;0
+     * ###gameobject
      * PowerUp;Freeze;20;50;0;0
      * ENDL#
      * 
 ### Example2
-     * 0
-     * 3
+### note: situation when user save at the end/ or very beginning of a level
+     * 60
+     * 4
      * easy
      * 1
+     * ###user
      * Andrew;SHIP1;100;20;300;450;10;10;Faster,5,20 
      * ENDL#
 
