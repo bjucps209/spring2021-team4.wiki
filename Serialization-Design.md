@@ -1,5 +1,5 @@
 # Serialization Design
-The game will be save in a customize .dat file named with username, using JAVA build in library- DataInputStream and DataOutputStream. The game will load/save the file once the player envoke the correspond save/load button
+The game will be save in a customize .txt file named with username, using JAVA build in library- PrintWriter and BufferedReader. The game will load/save the file once the player envoke the correspond save/load button
 
 The first line of file will consist of the amount of time left at the current level:
 ## Note:
