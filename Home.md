@@ -11,6 +11,7 @@
 * [Game Object Model Design](https://github.com/bjucps209/spring2021-team4/wiki/Game-Object-Model-Design)
 * [Level Builder Design](https://github.com/bjucps209/spring2021-team4/wiki/Level-Builder-Design)
 * [High Scores](https://github.com/bjucps209/spring2021-team4/wiki/High-Score-Design)
+* [User Profile](https://github.com/bjucps209/spring2021-team4/wiki/User-Profile-Serialization-design)
 
 ## Journals
 * [Christ Journal](https://github.com/bjucps209/spring2021-team4/wiki/ChristJournal)
