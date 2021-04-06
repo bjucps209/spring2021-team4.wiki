@@ -1,3 +1,10 @@
+
+# Developer Ownership
+Basic Game Play - Conner
+Serialization - Joel
+Level Builder - Ryan
+Auxiliary screens - Nick
+
 # Alpha 4/10/2021
 
 | Feature | Type | Assignee(s) | Status |
@@ -13,6 +20,7 @@
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
 |Profile | Required | Conner/Joel | in progress |
+|High Score | Required | Nick | in progress |
 
 
 
@@ -21,13 +29,13 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Health powerups | Required | ? | in progress |
-|Temporary invincibility powerups | Required | ? | in progress |
-|Freeze/slow entities powerups | Required | ? | in progress |
-|Speed up/down panels | Required | ? | in progress |
-|Different projectiles | Required | ? | in progress |
-|Different enemies | Required | ? | in progress |
-|Optional 2 player mode | Required |? | in progress |
+|Health powerups | Optional | ? | in progress |
+|Temporary invincibility powerups | Optional | ? | in progress |
+|Freeze/slow entities powerups | Optional | ? | in progress |
+|Speed up/down panels | Optional | ? | in progress |
+|Different projectiles | Optional | ? | in progress |
+|Different enemies | Optional | ? | in progress |
+|Optional 2 player mode | Optional |? | in progress |
 
 
 # Release Candidate 4/24/2021
