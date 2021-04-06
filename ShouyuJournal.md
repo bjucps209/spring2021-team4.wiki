@@ -8,4 +8,5 @@
 | 3/30/21 | Initial serizalization design | 30 minutes |
 | 4/2/21 | Finalize serizalization design | 120 minutes |
 | 4/3/21 | Peer review | 45 minutes |
-| 4/6/21 | Design and implement User Profile | 90 minutes |
+| 4/5/21 | Design and implement User Profile | 90 minutes |
+| 4/6/21 | Design and implement User Profile | 60 minutes |
