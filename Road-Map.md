@@ -1,9 +1,9 @@
 
 # Developer Ownership
-Basic Game Play - Conner
-Serialization - Joel
-Level Builder - Ryan
-Auxiliary screens - Nick
+* Basic Game Play - Conner
+* Serialization - Joel
+* Level Builder - Ryan
+* Auxiliary screens - Nick
 
 # Alpha 4/10/2021
 
