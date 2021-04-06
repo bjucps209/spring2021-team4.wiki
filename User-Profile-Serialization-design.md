@@ -8,5 +8,5 @@ user name; total coins; current user ship skin; and owned ship skins each separa
 
 ## Example
 * 2
-* Jack;10;SHIP1;SHIP1,SHIP2
+* Jack;10;SHIP2;SHIP1,SHIP2
 * David;200;SHIP1;SHIP1
