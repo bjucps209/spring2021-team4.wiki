@@ -8,6 +8,7 @@
 | 3/31/21 | Writing Level Design Wiki and initial design for level editor| 1hr|
 |4/2/21|More wiki editing|1hr|
 |4/3/21|Wiki editing, team meeting/peer review|2hrs|
-|4/5/21|Level Editor Work|1hr|
+|4/5/21|Level Editor Planning|1hr|
+|4/7/21|Begin basic work on level editor|---|
 
 
