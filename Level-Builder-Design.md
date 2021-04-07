@@ -10,7 +10,7 @@ The level information will be saved to a binary file. To potentially allow for m
 # Links to Classes
 [Level Data](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Level.java)<br>
 [Model Classes](https://github.com/bjucps209/spring2021-team4/tree/main/Wave/src/model)<br>
-[Save Method](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/LevelEditorMainWindow.java)<br>
+[Save Method](https://github.com/bjucps209/spring2021-team4/blob/main/Level%20Editor%20app/src/MainWindow.java)<br>
 [Load Method](https://github.com/bjucps209/spring2021-team4/blob/main/Wave/src/model/Wave.java)
 
 # Design Review
