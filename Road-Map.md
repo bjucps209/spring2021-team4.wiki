@@ -10,7 +10,7 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 |Title Screen | Required | Nick | in progress |
-|About Screen | Required | Nick | in progress |
+|About Screen | Required | Nick | Done |
 |Scoring | Required | Conner/Nick | in progress |
 |Difficulty level | Required | Conner/Nick | in progress |
 |Sound effects | Required | Nick | in progress |
