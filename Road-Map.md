@@ -20,7 +20,7 @@
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
 |Profile | Required | Conner/Joel | in progress |
-|High Score | Required | Nick | in progress |
+|High Score | Required | Nick | Done |
 
 
 
