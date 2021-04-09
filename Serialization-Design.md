@@ -59,7 +59,7 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 1
      * ###user
-     * Andrew;SHIP1;100;20;300;450;10;10;Faster,5,20 
+     * Andrew;SHIP1;100;20;300;450;10;10
      * ENDL#
 
 ### Example3
