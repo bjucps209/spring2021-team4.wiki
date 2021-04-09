@@ -69,9 +69,9 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 2
      * ###user
-     * SHIP1;20;300;450;10;10;Faster,5,20 
+     * 20;SHIP1;300;450;10;10;Faster,5,20 
      * ###user
-     * SHIP2;100;20;300;450;10;10;Faster,5,20 
+     * 100;SHIP2;20;300;450;10;10;Faster,5,20 
      * ENDL#
 
 ### Example4
