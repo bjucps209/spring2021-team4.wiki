@@ -5,7 +5,8 @@
 | 2021-03-25 | 2.25 hours | Team meeting |
 | 2021-03-30 | 30 mins | Git practice |
 | 2021-03-31 | 1 hour | Asset, Music, and Sound effect hunting |
-| 2021-04-03 | 2 hours | more assets, Highscore work, wiki work |
+| 2021-04-03 | 2 hours | more assets, High score work, wiki work |
 | 2021-04-03 | 1 hour | peer review, wiki work |
 | 2021-04-08 | 30 mins | simple GUI, wiki work |
 | 2021-04-09 | 2 hours | High score model |
+| 2021-04-09 | 2 hours | GUI design |
