@@ -17,11 +17,11 @@ The fourth line consist a number indicate number of player
 A string of ###user will come before every string line consist of player's information
 
 ### format for single player
-The format for player's information comes in a **string line** with username; shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
+The format for player's information comes in a **string line** with username; totalCoins; current score in the level; shipSkin;  UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
 
 ### format for more than one player
-The format for player's information comes in a **string line** with shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons. 
-### Note: userName is been taken out,** since this mode of game does not require any login of user.**
+The format for player's information comes in a **string line** with  current score in the level; shipSkin; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons. 
+### Note: username and totalCoins is been taken out,** since this mode of game does not require any login of user.**
 
 The line after player's information consist the number of game Object
 
@@ -40,11 +40,11 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 1
      * ###user
-     * Jack;SHIP1;100;20;300;450;10;10;Faster,5,20  
+     * Jack;100;20;SHIP1;300;450;10;10;Faster,5,20  
 ### Explanation: Faster is an example affect make player move faster. The    player gain a increase of speed by5, and for 20 seconds
      * 3
      * ###gameobject
-     * EnemyObject;GHOST;100;230;4;4;Freeze,0,5
+     * EnemyObject;GHOST;100;230;4;4;Freeze,0,5; Faster,5,20
 ### Explanation: Freeze is an powerup that change the deltax and deltay for EnemyObject to 0 for 5 seconds
      * ###gameobject
      * Obstacle;Obstacle;100;250;0;0
@@ -59,7 +59,7 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 1
      * ###user
-     * Andrew;SHIP1;100;20;300;450;10;10
+     * Andrew;100;20;SHIP1;300;450;10;10
      * ENDL#
 
 ### Example3
@@ -69,7 +69,7 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 2
      * ###user
-     * SHIP1;100;20;300;450;10;10;Faster,5,20 
+     * SHIP1;20;300;450;10;10;Faster,5,20 
      * ###user
      * SHIP2;100;20;300;450;10;10;Faster,5,20 
      * ENDL#
