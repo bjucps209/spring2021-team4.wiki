@@ -10,3 +10,5 @@
 | 4/3/21 | Peer review | 45 minutes |
 | 4/5/21 | Design and implement User Profile | 90 minutes |
 | 4/6/21 | Design and implement User Profile | 60 minutes |
+| 4/8/21 | Design and implement Serialization | 90 minutes |
+| 4/9/21 | Design and implement User Profile | 330 minutes |
