@@ -44,7 +44,7 @@ The file ends with ENDL#, indicate the end of a files
 ### Explanation: Faster is an example affect make player move faster. The    player gain a increase of speed by5, and for 20 seconds
      * 3
      * ###gameobject
-     * EnemyObject;GHOST;100;230;5;5;4;4;Freeze,0,5; Faster,5,20
+     * EnemyObject;BOUNCER;100;230;5;5;4;4;Freeze,0,5; Faster,5,20
 ### Explanation: Freeze is an powerup that change the deltax and deltay for EnemyObject to 0 for 5 seconds
      * ###gameobject
      * Obstacle;Obstacle;100;250;5;5;0;0
