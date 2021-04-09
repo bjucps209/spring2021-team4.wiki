@@ -15,7 +15,7 @@
 |Difficulty level | Required | Conner/Nick | in progress |
 |Sound effects | Required | Nick | in progress |
 |Cheat mode | Required | Conner | in progress |
-|Help screen | Required | Nick | in progress |
+|Help screen | Required | Nick | Done |
 |Save/Load | Required | Joel | in progress |
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
