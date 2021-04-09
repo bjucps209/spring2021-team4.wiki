@@ -20,7 +20,8 @@ A string of ###user will come before every string line consist of player's infor
 The format for player's information comes in a **string line** with username; shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
 
 ### format for more than one player
-The format for player's information comes in a **string line** with shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons. Note: userName is been taken out,** since this mode of game does not require any login of user.**
+The format for player's information comes in a **string line** with shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons. 
+### Note: userName is been taken out,** since this mode of game does not require any login of user.**
 
 The line after player's information consist the number of game Object
 
