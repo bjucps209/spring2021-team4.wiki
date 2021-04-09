@@ -4,7 +4,8 @@ The game will be save in a customize .txt file named with username, using JAVA b
 The first line of file will consist of the amount of time left at the current level:
 ## Note:
 If the amount of time left is equal to 0. In another phrase the user saved at the end of a level.
-The file will simply save the game at the **next level ** with the exception that it is already the end of game
+The file will simply save the game at the **next level ** with the exception that it is already the end of game.
+If the user save at the end of game. The file will only consist with a line of "###END###" to indicate the end of entire game
 
 ##
 The second line of file will consist of a number indicate the current level
@@ -13,9 +14,13 @@ The third line of file will consist the difficulty level of the game in String, 
 
 The fourth line consist a number indicate number of player
 
-A string of ###user will come before every string line consist of user information
+A string of ###user will come before every string line consist of player's information
 
+### format for single player
 The format for player's information comes in a **string line** with username; shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
+
+### format for more than one player
+The format for player's information comes in a **string line** with shipSkin; totalCoins; current score in the level; UpperLeftXPosition; UpperLeftPosition; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons. Note: userName is been taken out,** since this mode of game does not require any login of user.**
 
 The line after player's information consist the number of game Object
 
@@ -55,6 +60,22 @@ The file ends with ENDL#, indicate the end of a files
      * ###user
      * Andrew;SHIP1;100;20;300;450;10;10;Faster,5,20 
      * ENDL#
+
+### Example3
+### note: more than 1 player mode
+     * 28
+     * 4
+     * easy
+     * 2
+     * ###user
+     * SHIP1;100;20;300;450;10;10;Faster,5,20 
+     * ###user
+     * SHIP2;100;20;300;450;10;10;Faster,5,20 
+     * ENDL#
+
+### Example4
+### note: save at the end of game
+     * ###END###
 
 
 ## url for save/load function and test case
