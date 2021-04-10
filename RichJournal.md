@@ -10,3 +10,4 @@
 | 2021-04-08 | 30 mins | simple GUI, wiki work |
 | 2021-04-09 | 2 hours | High score model |
 | 2021-04-09 | 2 hours | GUI design |
+| 2021-04-10 | 1.5 hours | High Score GUI design |
