@@ -17,4 +17,4 @@
 | **WEEL OF 3/28-4/3** | **TOTAL FOR THE WEEK** | **8.25 hours** |
 | 4/5 | Preparing model logic for player movement and enemy collisions with wall | 0.75 hours |
 | 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
-| 4/10 | Connecting gui, key handling, model revamp for properties and binding, finishing up final alpha | 2 hours |
+| 4/10 | Connecting gui, key handling, model revamp for properties and binding, finishing up final alpha | 2.75 hours |
