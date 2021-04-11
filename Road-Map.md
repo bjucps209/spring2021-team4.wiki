@@ -9,7 +9,7 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Title Screen | Required | Nick | in progress |
+|Title Screen | Required | Nick | Done |
 |About Screen | Required | Nick | Done |
 |Help screen | Required | Nick | Done |
 |Player control | Required | Conner| Done |
