@@ -12,3 +12,4 @@
 | 4/6/21 | Design and implement User Profile | 60 minutes |
 | 4/8/21 | Design and implement Serialization | 90 minutes |
 | 4/9/21 | Design and implement User Profile | 330 minutes |
+| 4/10/21 | Design and implement User Profile | 30 minutes |
