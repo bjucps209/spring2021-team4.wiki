@@ -15,6 +15,7 @@
 |Player control | Required | Conner| Done |
 |Enemy Movement | Required | Conner | Done |
 |Graphics | Required | Nick | Done |
+| Level Builder | Optional | Ryan | 98% |
 
 
 # Beta 4/17/2021
