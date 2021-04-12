@@ -16,8 +16,8 @@
 |Enemy Movement | Required | Conner | Done |
 |Graphics | Required | Nick | Done |
 | Level Builder | Optional | Ryan | 98% |
-
-
+|Save/Load | Required | Joel | in progress |
+|Profile | Required | Conner/Joel | done |
 # Beta 4/17/2021
 
 | Feature | Type | Assignee(s) | Status |
@@ -26,7 +26,6 @@
 |Difficulty level | Required | Conner/Nick | in progress |
 |Sound effects | Required | Nick | in progress |
 |Cheat mode | Required | Conner | in progress |
-|Save/Load | Required | Joel | in progress |
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
 |Profile | Required | Conner/Joel | in progress |
