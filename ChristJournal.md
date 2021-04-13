@@ -19,3 +19,7 @@
 | 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
 | 4/10 | Connecting gui, key handling, model revamp for properties and binding, finishing up final alpha | 3.25 hours |
 | **WEEL OF 4/4-4/10** | **TOTAL FOR THE WEEK** | **4.50 hours** |
+| 4/12 | Worked on collision detection and integrating level designer | 2 hours |
+| 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
+| 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
+| 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
