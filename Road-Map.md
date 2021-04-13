@@ -28,7 +28,6 @@
 |Cheat mode | Required | Conner | in progress |
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
-|Profile | Required | Conner/Joel | in progress |
 |Health powerups | Optional | ? | in progress |
 |Temporary invincibility powerups | Optional | ? | in progress |
 |Freeze/slow entities powerups | Optional | ? | in progress |
