@@ -17,7 +17,7 @@
 |Graphics | Required | Nick | Done |
 | Level Builder | Optional | Ryan | 98% |
 |Save/Load | Required | Joel | in progress |
-|Profile | Required | Conner/Joel | done |
+|Profile | Required | Joel | done |
 # Beta 4/17/2021
 
 | Feature | Type | Assignee(s) | Status |
