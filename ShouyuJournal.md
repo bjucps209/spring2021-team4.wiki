@@ -13,3 +13,6 @@
 | 4/8/21 | Design and implement Serialization | 90 minutes |
 | 4/9/21 | Design and implement User Profile | 330 minutes |
 | 4/10/21 | Design and implement User Profile | 30 minutes |
+| 4/12/21 | powerup design | 60 minutes |
+| 4/13/21 | powerups design | 60 minutes |
+| 4/14/21 | powerups  | 150 minutes |
