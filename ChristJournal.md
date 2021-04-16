@@ -21,5 +21,5 @@
 | **WEEL OF 4/4-4/10** | **TOTAL FOR THE WEEK** | **4.50 hours** |
 | 4/12 | Worked on collision detection and integrating level designer | 2 hours |
 | 4/14 | Fixed controls and collision detection, heavy thread and timeline work | 1.75 hours |
-| 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
+| 4/15 | Fix thread bugs and logic errors | 0.5 hours |
 | 4/6 | Talked with team about plans for gui and model cohesiveness | 0.5 hours |
