@@ -41,8 +41,8 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 1
      * ###user
-     * Jack;100;20;58;SHIP1;300;450;5;5;10;10;PowerUp,TemporaryInvincible,5,3
-### Explanation: TemporaryInvincible is a powerup that still can last for 5 seconds, and right now has lasted for 3 seconds
+     * Jack;100;20;58;SHIP1;300;450;5;5;10;10;PowerUp,TemporaryInvincible,5,3,18
+### Explanation: TemporaryInvincible is a powerup that still can last for 5 seconds, and right now has lasted for 3 seconds, and it starts during the 18 seconds remaining of the game
      * 3
      * ###gameobject
      * EnemyObject;BOUNCER;100;230;5;5;4;4;60
