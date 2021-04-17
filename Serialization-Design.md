@@ -29,7 +29,7 @@ The line after player's information consist the number of game Object
 ## Note: this will only appear if the player did not save at the end of game.
 
 A string of ###gameobject will come before every string line consist of game object
-The format for game object comes in a **string line** with object type; specific Object Type; UpperLeftXPosition; UpperLeftYposition; deltaX; delatY; and additional affects on the object, each separate by a colon. Additionally, information for additional affects will be separate by commas within the colons.
+The format for game object comes in a **string line** with object type; specific Object Type; UpperLeftXPosition; UpperLeftYposition; deltaX; delatY;appearTime; and additional affects on the object, each separate by a colon. Additionally, information for additional affects will be separate by commas within the colons.
 
 The file ends with ENDL#, indicate the end of a files
 
@@ -41,23 +41,23 @@ The file ends with ENDL#, indicate the end of a files
      * easy
      * 1
      * ###user
-     * Jack;100;20;58;SHIP1;300;450;5;5;10;10;Faster,5,20  
-### Explanation: Faster is an example affect make player move faster. The    player gain a increase of speed by5, and for 20 seconds
+     * Jack;100;20;58;SHIP1;300;450;5;5;10;10;PowerUp,TemporaryInvincible,5,3
+### Explanation: TemporaryInvincible is a powerup that still can last for 5 seconds, and right now has lasted for 3 seconds
      * 3
      * ###gameobject
-     * EnemyObject;BOUNCER;100;230;5;5;4;4;Freeze,0,5; Faster,5,20
-### Explanation: Freeze is an powerup that change the deltax and deltay for EnemyObject to 0 for 5 seconds
+     * EnemyObject;BOUNCER;100;230;5;5;4;4;60
+
      * ###gameobject
-     * Obstacle;Obstacle;100;250;5;5;0;0
+     * Obstacle;Obstacle;100;250;5;5;0;0;60
      * ###gameobject
-     * PowerUp;Freeze;20;50;5;5;0;0
+     * PowerUp;Freeze;20;50;5;5;0;0;60
      * ENDL#
      * 
 ### Example2
 ### note: situation when user save at the end/ or very beginning of a level
      * 60
      * 4
-     * easyx`
+     * easy
      * 1
      * ###user
      * Andrew;200;25;30;SHIP1;300;450;5;5;10;10
