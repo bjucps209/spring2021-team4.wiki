@@ -23,5 +23,5 @@
 | 4/14 | Fixed controls and collision detection, heavy thread and timeline work | 1.75 hours |
 | 4/15 | Fix thread bugs and logic errors | 0.5 hours |
 | 4/16 | Helped team with some bugs | 0.75 hours |
-| 4/17 | Rework of hit detection, implemented new enemies and helped with scoring and timer | 3.75 hours |
-| **WEEL OF 4/11-4/17** | **TOTAL FOR THE WEEK** | **8.75 hours** |
+| 4/17 | Rework of hit detection, implemented new enemies and helped with scoring and timer | 4 hours |
+| **WEEL OF 4/11-4/17** | **TOTAL FOR THE WEEK** | **9 hours** |
