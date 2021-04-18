@@ -12,11 +12,10 @@
 |4/7/21|Begin basic work on level editor (writing basic functions)|2hrs|
 |4/8/21|More Level Editor Work (more method implementation)|3hrs|
 |4/9/21|Level Editor work (slight polish and more method implementation)|3hrs|
-|4/10/21|Level Editor at 98% finished now |3hrs|
-
-# What's left for Level Builder?
-* need saved files to be accessible by Wave
-* need to un-comment loadCustomLevel() method in Wave class
-* add limits so the user cannot create an object outside of the size of the actual game window (x or y values are bigger or smaller than the gameWindow's pane size)
+|4/10/21|Level Editor at 90% finished now |3hrs|
+|4/14/21|Configure level editor to serialize information with new model|2hrs|
+|4/15/21|Develop load function to load file info into an instantiated level|3hrs|
+|4/16/21|designed gui to work with load custom file for level editor, cannot start a game, but can create a list of levels to pass a game, other level builder updates|3hrs|
+|4/17/21|Updating level editor save and load file functions to work with slightly changed models, small level builder tweaks|4hrs|
 
 
