@@ -28,10 +28,10 @@
 |Cheat mode | Required | Conner | in progress |
 |Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | in progress |
-|powerups | Optional | ? | in progress |
+|powerups | Optional | Joel | done |
 |Speed up/down panels | Optional | ? | in progress |
 |Different projectiles | Optional | ? | in progress |
-|Different enemies | Optional | ? | in progress |
+|Different enemies | Optional | Conner |done |
 |Optional 2 player mode | Optional |? | in progress |
 
 
