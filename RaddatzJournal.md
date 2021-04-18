@@ -15,7 +15,7 @@
 |4/10/21|Level Editor at 90% finished now |3hrs|
 |4/14/21|Configure level editor to serialize information with new model|2hrs|
 |4/15/21|Develop load function to load file info into an instantiated level|3hrs|
-|4/16/21|designed gui to work with load custom file for level editor, cannot start a game, but can create a list of levels to pass a game, other level builder updates|3hrs|
+|4/16/21|designed gui to work with load custom file for level editor, cannot start a game, but can create a list of levels to pass a game, other level builder updates, designed method to search directory for a file name.|4hrs|
 |4/17/21|Updating level editor save and load file functions to work with slightly changed models, small level builder tweaks|4hrs|
 
 
