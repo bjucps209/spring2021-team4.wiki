@@ -23,12 +23,11 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 |Scoring | Required | Conner/Nick | done|
-|Level | Required | Conner | in progress|
+|Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | done |
 |powerups | Optional | Joel | done |
-
 |Different enemies | Optional | Conner |done |
-
+| Collision Detection | Optional | Conner |done |
 
 # Release Candidate 4/24/2021
 
