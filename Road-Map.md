@@ -22,23 +22,24 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Scoring | Required | Conner/Nick | in progress |
-|Difficulty level | Required | Conner/Nick | in progress |
-|Sound effects | Required | Nick | in progress |
-|Cheat mode | Required | Conner | in progress |
-|Level | Required | Conner | in progress |
-|Level Designer | Required | Ryan | in progress |
+|Scoring | Required | Conner/Nick | done|
+|Level | Required | Conner | in progress|
+|Level Designer | Required | Ryan | done |
 |powerups | Optional | Joel | done |
-|Speed up/down panels | Optional | ? | in progress |
-|Different projectiles | Optional | ? | in progress |
+
 |Different enemies | Optional | Conner |done |
-|Optional 2 player mode | Optional |? | in progress |
 
 
 # Release Candidate 4/24/2021
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
+|Difficulty level | Required | Conner/Nick | in progress |
+|Sound effects | Required | Nick | in progress |
+|Cheat mode | Required | Conner | in progress |
+|Speed up/down panels | Optional | ? | in progress |
+|Different projectiles | Optional | ? | in progress |
+|Optional 2 player mode | Optional |? | in progress |
 |survive-as-long-as-possible mode | Optional | ? | in progress |
 |Synced background element with music | Optional | ? | in progress |
 |Final Boss | Optional | ? | in progress |
