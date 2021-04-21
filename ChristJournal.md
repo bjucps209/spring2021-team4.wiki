@@ -25,3 +25,6 @@
 | 4/16 | Helped team with some bugs | 0.75 hours |
 | 4/17 | Rework of hit detection, implemented new enemies and helped with scoring and timer | 4 hours |
 | **WEEL OF 4/11-4/17** | **TOTAL FOR THE WEEK** | **9 hours** |
+| 4/19 | Bug squashing | 0.5 hours |
+| 4/20 | More bug squashing | 0.5 hours |
+| 4/21 | Difficulty speed, obstacle collision detection | 1 hour |
