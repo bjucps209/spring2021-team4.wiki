@@ -27,4 +27,6 @@
 | **WEEL OF 4/11-4/17** | **TOTAL FOR THE WEEK** | **9 hours** |
 | 4/19 | Bug squashing | 0.5 hours |
 | 4/20 | More bug squashing | 0.5 hours |
-| 4/21 | Difficulty speed, obstacle collision detection | 1 hour |
+| 4/21 | Difficulty speed, obstacle collision detection, bug fixing, level loading | 2 hours |
+| 4/22 | Obstacle detection, level loading | 1 hour |
+| 4/23 | Powerup work, level progression | 1.25 hours |
