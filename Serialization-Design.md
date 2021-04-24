@@ -40,6 +40,7 @@ The file ends with ENDL#, indicate the end of a files
 ### Example 1
      * 15
      * 2
+     * 20
      * easy
      * 1
      * ###user
@@ -59,6 +60,7 @@ The file ends with ENDL#, indicate the end of a files
 ### note: situation when user save at the end/ or very beginning of a level
      * 60
      * 4
+     * 40
      * easy
      * 1
      * ###user
@@ -70,6 +72,7 @@ The file ends with ENDL#, indicate the end of a files
 ### note: more than 1 player mode
      * 28
      * 4
+     * 50
      * easy
      * 2
      * ###user
