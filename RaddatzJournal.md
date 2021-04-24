@@ -20,6 +20,6 @@
 |4/18/21|Begin adding shop to Wave GUI|1hr|
 |4/22/21|Adding various screens to MainWindow GUI|4hrs|
 |4/23/21|Worked on logging in users, more Menu screen implementation, and some bug fixing|7hrs|
-|4/24/21|bug fixing, allow user to load skins|3hrs|
+|4/24/21|bug fixing, skins show up in game now|3hrs|
 
 
