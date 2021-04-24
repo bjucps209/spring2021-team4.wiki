@@ -14,3 +14,5 @@
 | 2021-04-10 | 3.5 hours | GUI work, wiki work |
 | 2021-04-16 | 30 mins | bug fixing |
 | 2021-04-17 | 6 hours | GUI work, high score work |
+| 2021-04-23 | 1 hour | class time, GUI work |
+| 2021-04-24 | 1 hour | High Score fixing |
