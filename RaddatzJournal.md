@@ -17,5 +17,9 @@
 |4/15/21|Develop load function to load file info into an instantiated level|3hrs|
 |4/16/21|designed gui to work with load custom file for level editor, cannot start a game, but can create a list of levels to pass a game, other level builder updates, designed method to search directory for a file name.|4hrs|
 |4/17/21|Updating level editor save and load file functions to work with slightly changed models, small level builder tweaks|4hrs|
+|4/18/21|Begin adding shop to Wave GUI|1hr|
+|4/22/21|Adding various screens to MainWindow GUI|4hrs|
+|4/23/21|Worked on logging in users, more Menu screen implementation, and some bug fixing|7hrs|
+|4/24/21|bug fixing, allow user to load skins|3hrs|
 
 
