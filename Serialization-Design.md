@@ -10,10 +10,10 @@ along with another line consist of userName;totalCoins;current score;ShipSkin
 
 ##
 The second line of file will consist of a number indicate the current level
+The Third line of the file consist the current score of the level
+The fourth line of file will consist the difficulty level of the game in String, such as {easy,medium,hard}
 
-The third line of file will consist the difficulty level of the game in String, such as {easy,medium,hard}
-
-The fourth line consist a number indicate number of player
+The fifth line consist a number indicate number of player
 
 A string of ###user will come before every string line consist of player's information
 
