@@ -16,4 +16,7 @@
 | 4/12/21 | powerup design | 60 minutes |
 | 4/13/21 | powerups design | 60 minutes |
 | 4/14/21 | powerups  | 150 minutes |
-| 4/17/21 | powerups and serialization | 6.5 minutes |
+| 4/17/21 | powerups and serialization | 6.5 hour |
+| 4/19/21 | powerups and serialization | 2 hour |
+| 4/23/21 | powerups and serialization | 2 hour |
+| 4/24/21 | powerups and serialization | 6 hour |
