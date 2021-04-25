@@ -33,16 +33,16 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Difficulty level | Required | Conner/Nick | in progress |
-|Sound effects | Required | Nick | in progress |
-|Cheat mode | Required | Conner | in progress |
+|Difficulty level | Required | Conner/Nick | done |
+|Sound effects | Required | Nick | done |
+|Cheat mode | Required | Joel | done |
 |Speed up/down panels | Optional | ? | in progress |
 |Different projectiles | Optional | ? | in progress |
 |Optional 2 player mode | Optional |? | in progress |
 |survive-as-long-as-possible mode | Optional | ? | in progress |
 |Synced background element with music | Optional | ? | in progress |
 |Final Boss | Optional | ? | in progress |
-|Player skin shop | Optional | ? | in progress |
+|Player skin shop | Optional | Ryan | done |
 |Easter eggs | Optional | ? | in progress |
 
 # Final Release 4/28/2021
