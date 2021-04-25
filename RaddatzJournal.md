@@ -19,7 +19,7 @@
 |4/17/21|Updating level editor save and load file functions to work with slightly changed models, small level builder tweaks|4hrs|
 |4/18/21|Begin adding shop to Wave GUI|1hr|
 |4/22/21|Adding various screens to MainWindow GUI|4hrs|
-|4/23/21|Worked on logging in users, more Menu screen implementation, and some bug fixing|7hrs|
+|4/23/21|Worked on logging in users, more Menu screen implementation, and some bug fixing|6hrs|
 |4/24/21|bug fixing, skins show up in game now|2 1/2hrs|
 
 
