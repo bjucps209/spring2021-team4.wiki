@@ -23,7 +23,6 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 |Scoring | Required | Conner/Nick | done|
-|Level | Required | Conner | in progress |
 |Level Designer | Required | Ryan | done |
 |powerups | Optional | Joel | done |
 |Different enemies | Optional | Conner |done |
@@ -33,7 +32,8 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Difficulty level | Required | Conner/Nick | done |
+|Level | Required | Conner/Nick | done |
+|Difficulty level | Required | Conner | done |
 |Sound effects | Required | Nick | done |
 |Cheat mode | Required | Joel | done |
 |Speed up/down panels | Optional | ? | in progress |
