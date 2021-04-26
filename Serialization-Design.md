@@ -21,13 +21,8 @@ A string of ###user will come before every string line consist of player's infor
 ### format for single player
 The format for player's information comes in a **string line** with username; totalCoins; current score in the level;health; shipSkin;  UpperLeftXPosition; UpperLeftPosition; width;height;deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons
 
-### format for more than one player
-The format for player's information comes in a **string line** with  current score in the level; health; shipSkin; UpperLeftXPosition; UpperLeftPosition;width;height; deltaX; deltaY; and additional affects on the player separate by a colon. Additionally, information for additional affects will be separate by commas according to the additional affect type within the colons. 
-### Note: username and totalCoins is been taken out,** since this mode of game does not require any login of user.**
-
 The line after player's information consist the number of game Object
 
-## Note: this will only appear if the player did not save at the end of game.
 
 A string of ###gameobject will come before every string line consist of game object
 The format for game object comes in a **string line** with object type; specific Object Type; UpperLeftXPosition; UpperLeftYposition; deltaX; delatY;appearTime; and additional affects on the object, each separate by a colon. Additionally, information for additional affects will be separate by commas within the colons.
@@ -66,18 +61,6 @@ The file ends with ENDL#, indicate the end of a files
      * 0
      * ENDL#
 
-### Example3
-### note: more than 1 player mode
-     * 28
-     * 4
-     * 50
-     * easy
-     * 2
-     * ###user
-     * 20;87;SHIP1;300;450;5;5;10;10;Faster,5,20 
-     * ###user
-     * 20;15;SHIP2;20;300;450;5;5;10;10;Faster,5,20 
-     * ENDL#
 
 ### Example4
 ### note: save at the end of game
