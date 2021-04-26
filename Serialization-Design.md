@@ -48,7 +48,6 @@ The file ends with ENDL#, indicate the end of a files
      * 3
      * ###gameobject
      * EnemyObject;BOUNCER;100;230;5;5;4;4;60
-
      * ###gameobject
      * Obstacle;Obstacle;100;250;5;5;0;0;60
      * ###gameobject
