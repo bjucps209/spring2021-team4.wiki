@@ -5,8 +5,7 @@ The first line of file will consist of the amount of time left at the current le
 ## Note:
 If the amount of time left is equal to 0. In another phrase the user saved at the end of a level.
 The file will simply save the game at the **next level ** with the exception that it is already the end of game.
-If the user save at the end of game. The file will only consist with a line of "###END###" to indicate the end of entire game
-along with another line consist of userName;totalCoins;current score;ShipSkin
+If the user save at the end of game. The file will only consist with a line of "###END###" to indicate the end of entire game.
 
 ##
 The second line of file will consist of a number indicate the current level
@@ -84,7 +83,6 @@ The file ends with ENDL#, indicate the end of a files
 ### Example4
 ### note: save at the end of game
      * ###END###
-     * Alex;25;200;SHIP1
 
 
 ## url for save/load function and test case
