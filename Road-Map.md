@@ -15,8 +15,8 @@
 |Player control | Required | Conner| Done |
 |Enemy Movement | Required | Conner | Done |
 |Graphics | Required | Nick | Done |
-| Level Builder | Optional | Ryan | 98% |
-|Save/Load | Required | Joel | in progress |
+| Level Builder | Optional | Ryan | Done |
+|Save/Load | Required | Joel | Done |
 |Profile | Required | Joel | done |
 # Beta 4/17/2021
 
@@ -32,17 +32,17 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Level | Required | Conner/Nick | done |
+|Level | Required | Conner/Joel | done |
 |Difficulty level | Required | Conner | done |
 |Sound effects | Required | Nick | done |
 |Cheat mode | Required | Joel | done |
+|Player skin shop | Optional | Ryan | done |
 |Speed up/down panels | Optional | ? | in progress |
 |Different projectiles | Optional | ? | in progress |
 |Optional 2 player mode | Optional |? | in progress |
 |survive-as-long-as-possible mode | Optional | ? | in progress |
 |Synced background element with music | Optional | ? | in progress |
 |Final Boss | Optional | ? | in progress |
-|Player skin shop | Optional | Ryan | done |
 |Easter eggs | Optional | ? | in progress |
 
 # Final Release 4/28/2021
