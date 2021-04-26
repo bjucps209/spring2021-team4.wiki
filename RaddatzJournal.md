@@ -21,5 +21,6 @@
 |4/22/21|Adding various screens to MainWindow GUI|4hrs|
 |4/23/21|Worked on logging in users, more Menu screen implementation, and some bug fixing|6hrs|
 |4/24/21|bug fixing, skins show up in game now|2 1/2hrs|
+|4/26/21|commented all files, created 10 levels, small bug fixing/visual polish|3hrs|
 
 
