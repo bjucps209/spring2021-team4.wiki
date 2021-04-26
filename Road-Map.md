@@ -37,13 +37,6 @@
 |Sound effects | Required | Nick | done |
 |Cheat mode | Required | Joel | done |
 |Player skin shop | Optional | Ryan | done |
-|Speed up/down panels | Optional | ? | in progress |
-|Different projectiles | Optional | ? | in progress |
-|Optional 2 player mode | Optional |? | in progress |
-|survive-as-long-as-possible mode | Optional | ? | in progress |
-|Synced background element with music | Optional | ? | in progress |
-|Final Boss | Optional | ? | in progress |
-|Easter eggs | Optional | ? | in progress |
 
 # Final Release 4/28/2021
 
