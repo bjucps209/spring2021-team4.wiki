@@ -62,7 +62,7 @@ The file ends with ENDL#, indicate the end of a files
      * ENDL#
 
 
-### Example4
+### Example3
 ### note: save at the end of game
      * ###END###
 
