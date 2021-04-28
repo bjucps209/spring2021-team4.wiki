@@ -32,3 +32,4 @@
 | 4/23 | Powerup work, level progression | 1.25 hours |
 | 4/24 | Powerup work, level progression, timer issues, helped gui, did final checks and publishing for release candidate | 4 hours |
 | **WEEK OF 4/18-4/24** | **TOTAL FOR THE WEEK** | **9.25 hours** |
+| 4/27 | Bug fixes and helping team | 1 hour |
