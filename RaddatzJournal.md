@@ -22,5 +22,7 @@
 |4/23/21|Worked on logging in users, more Menu screen implementation, and some bug fixing|6hrs|
 |4/24/21|bug fixing, skins show up in game now|2 1/2hrs|
 |4/26/21|commented all files, created 10 levels, small bug fixing/visual polish|3hrs|
+|4/27/21|various bug fixing and visual polishing|1hr|
+|4/28/21|various bug fixes and visual polishing|1hr|
 
 
