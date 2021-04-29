@@ -34,3 +34,4 @@
 | **WEEK OF 4/18-4/24** | **TOTAL FOR THE WEEK** | **9.25 hours** |
 | 4/27 | Bug fixes and helping team | 1 hour |
 | 4/28 | Bug fixes and helping team. Polishing. Preparing for release documentation | 4 hour |
+| **WEEK OF 4/25-5/1** | **TOTAL FOR THE WEEK** | **5 hours** |
