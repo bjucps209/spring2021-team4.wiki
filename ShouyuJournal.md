@@ -23,3 +23,6 @@
 | 4/24/26 | powerups and serialization | 2 hour |
 | 4/25/21 | powerups and serialization | 1 hour |
 | 4/28/21 | debug | 2 hour |
+
+
+## total time spent: 41.75 hr
