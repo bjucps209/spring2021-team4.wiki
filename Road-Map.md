@@ -43,4 +43,4 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-|Bug fixing | Required | Whole team | in progress |
+|Bug fixing | Required | Whole team | done |
