@@ -16,4 +16,4 @@
 | 2021-04-17 | 6 hours | GUI work, high score work |
 | 2021-04-23 | 1 hour | class time, GUI work |
 | 2021-04-24 | 8.5 hours | High Score fixing, GUI work, Level Progression, Music |
-| 2021-04-28 | 7 hours | High Score fixing, GUI polishing |
+| 2021-04-28 | 7.25 hours | High Score fixing, GUI polishing |
